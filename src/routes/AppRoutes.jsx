@@ -9,13 +9,13 @@ import Register from '../pages/Register/Register';
 import ForgotPassword from '../pages/ForgotPassword/ForgotPassword';
 import OTP from '../pages/OTP/OTP';
 import ResetPassword from '../pages/ResetPassword/ResetPassword';
-import AdminDashboard from '../pages/Admin/Dashboard/AdminDashboard';
-import AdminProducts from '../pages/Admin/Products/AdminProducts';
-import AdminCategories from '../pages/Admin/Categories/AdminCategories';
-import AdminOrders from '../pages/Admin/Orders/AdminOrders';
-import AdminCustomers from '../pages/Admin/Customers/AdminCustomers';
+import AdminDashboard from '../pages/admin/Dashboard/AdminDashboard';
+import AdminProducts from '../pages/admin/Products/AdminProducts';
+import AdminCategories from '../pages/admin/Categories/AdminCategories';
+import AdminOrders from '../pages/admin/Orders/AdminOrders';
+import AdminCustomers from '../pages/admin/Customers/AdminCustomers';
 import AdminLayout from '../layouts/AdminLayout/AdminLayout';
-import UserDashboard from '../pages/User/Dashboard/UserDashboard';
+import UserDashboard from '../pages/user/Dashboard/UserDashboard';
 
 function AppRoutes() {
   return (
