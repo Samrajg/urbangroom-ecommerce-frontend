@@ -234,6 +234,22 @@ function AdminDashboard() {
           </div>
         </div>
 
+        {/* Predictive Restocking Estimator */}
+        <div className="card alerts-card">
+          <h3 className="card-title mb-4">Predictive Inventory Depletion</h3>
+          <div className="alert-list">
+            <div className="alert-item error" style={{ background: '#fffbeb', border: '1px solid #fde68a', color: '#b45309', padding: '10px 14px', borderRadius: '6px', fontSize: '13px', display: 'flex', alignItems: 'center' }}>
+              <span>🔮 <strong>Charcoal Face Wash</strong>: Estimated 4 days of stock remaining (depletes July 24, 2026).</span>
+            </div>
+            <div className="alert-item warning" style={{ padding: '10px 14px', borderRadius: '6px', fontSize: '13px', display: 'flex', alignItems: 'center' }}>
+              <span>🔮 <strong>Premium Beard Oil</strong>: Estimated 22 days of stock remaining (depletes August 11, 2026).</span>
+            </div>
+            <div className="alert-item" style={{ background: '#f0fdf4', border: '1px solid #bbf7d0', color: '#166534', padding: '10px 14px', borderRadius: '6px', fontSize: '13px', display: 'flex', alignItems: 'center' }}>
+              <span>🔮 <strong>Signature Cologne</strong>: Estimated 82 days of stock remaining (depletes October 10, 2026).</span>
+            </div>
+          </div>
+        </div>
+
         {/* 3. Top-Selling Products List */}
         <div className="card list-card">
           <h3 className="card-title mb-4">Top-Selling Products</h3>

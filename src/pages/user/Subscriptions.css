@@ -1,0 +1,130 @@
+.subscriptions-page {
+  min-height: 90vh;
+  padding-bottom: 60px;
+}
+
+.subscriptions-hero {
+  background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+  color: #ffffff;
+  padding: 40px 24px;
+  text-align: center;
+}
+
+.subscriptions-hero h2 {
+  font-family: 'Poppins', sans-serif;
+  font-size: 2.25rem;
+  font-weight: 700;
+}
+
+.subscriptions-hero p {
+  font-size: 1.05rem;
+  color: #94a3b8;
+  margin-top: 8px;
+}
+
+.subscriptions-list-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+  .subscriptions-list-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.sub-planner-card {
+  background-color: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  transition: opacity 0.3s;
+}
+
+.sub-planner-card.paused {
+  opacity: 0.7;
+}
+
+.sub-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.sub-product-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.sub-badge-status {
+  display: inline-block;
+  background-color: #f0fdf4;
+  color: #166534;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 20px;
+  margin-top: 4px;
+}
+
+.sub-planner-card.paused .sub-badge-status {
+  background-color: #f1f5f9;
+  color: #475569;
+}
+
+.sub-price-val {
+  font-size: 18px;
+  color: var(--accent);
+}
+
+.sub-alert {
+  background-color: #eff6ff;
+  border: 1px solid #bfdbfe;
+  color: #1e3a8a;
+  border-radius: 6px;
+  padding: 8px 12px;
+  font-size: 12.5px;
+  font-weight: 600;
+}
+
+.sub-details-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.sub-detail-col span {
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--subtext);
+  margin-bottom: 4px;
+}
+
+.sub-detail-col select {
+  padding: 8px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 13px;
+  background-color: #f8fafc;
+  outline: none;
+}
+
+.sub-detail-col p {
+  font-size: 14.5px;
+  color: var(--text);
+  margin: 0;
+}
+
+.sub-actions-row {
+  border-top: 1px solid var(--border);
+  padding-top: 16px;
+  display: flex;
+}

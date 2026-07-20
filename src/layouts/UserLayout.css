@@ -2,12 +2,85 @@
   display: flex;
   flex-direction: column;
   min-height: 100vh;
-  background-color: #f8fafc;
+  background-color: var(--background);
+  transition: background-color 0.3s;
 }
 
 .user-main-content {
   flex-grow: 1;
   padding-bottom: 60px;
+}
+
+/* Glassmorphic Header Navbar */
+.user-navbar {
+  position: sticky;
+  top: 0;
+  left: 0;
+  right: 0;
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(20px) saturate(190%);
+  -webkit-backdrop-filter: blur(20px) saturate(190%);
+  border-bottom: 1px solid rgba(229, 231, 235, 0.5);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.02);
+  z-index: 1000;
+  padding: 14px 0;
+  transition: all 0.3s ease;
+}
+
+.navbar-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.brand {
+  font-family: 'Poppins', sans-serif;
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  text-decoration: none;
+  background: linear-gradient(135deg, #0f172a 0%, #2563eb 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  transition: opacity 0.2s;
+}
+
+.brand:hover {
+  opacity: 0.85;
+}
+
+.nav-links {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.nav-link-btn {
+  color: #475569;
+  font-size: 14.5px;
+  font-weight: 600;
+  padding: 8px 16px;
+  border-radius: 20px;
+  text-decoration: none;
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  display: flex;
+  align-items: center;
+  border: 1px solid transparent;
+  background: transparent;
+}
+
+.nav-link-btn:hover {
+  background-color: rgba(37, 99, 235, 0.08);
+  color: var(--accent);
+}
+
+.nav-link-btn.active {
+  background-color: rgba(37, 99, 235, 0.12);
+  color: var(--accent);
+  border-color: rgba(37, 99, 235, 0.18);
 }
 
 /* Header Dropdown Menu */
@@ -24,24 +97,26 @@
 
 .dropdown-menu {
   position: absolute;
-  top: 100%;
+  top: 120%;
   left: 0;
-  background-color: #1e293b;
-  min-width: 170px;
-  border-radius: 8px;
-  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.3);
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  min-width: 190px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
   padding: 8px 0;
   z-index: 100;
   display: flex;
   flex-direction: column;
-  border: 1px solid rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(229, 231, 235, 0.6);
   animation: fade-drop 0.2s ease-out;
 }
 
 @keyframes fade-drop {
   from {
     opacity: 0;
-    transform: translateY(4px);
+    transform: translateY(6px);
   }
   to {
     opacity: 1;
@@ -50,32 +125,105 @@
 }
 
 .dropdown-item {
-  color: rgba(255, 255, 255, 0.8);
+  color: #475569;
   padding: 10px 16px;
   text-decoration: none;
-  font-size: 14px;
-  font-weight: 500;
+  font-size: 13.5px;
+  font-weight: 600;
   transition: all 0.2s;
   text-align: left;
 }
 
 .dropdown-item:hover {
-  background-color: #3b82f6;
-  color: #ffffff;
+  background-color: rgba(37, 99, 235, 0.08);
+  color: var(--accent);
 }
 
 .user-nav-badge {
   display: inline-flex;
   align-items: center;
-  background-color: rgba(255, 255, 255, 0.1);
-  color: #ffffff;
-  padding: 6px 12px;
+  background-color: rgba(37, 99, 235, 0.08);
+  color: var(--accent) !important;
+  padding: 6px 14px;
   border-radius: 20px;
   font-size: 14px;
   font-weight: 600;
+  border: 1px solid rgba(37, 99, 235, 0.15) !important;
 }
 
-/* Footer Styling */
+.user-nav-badge:hover {
+  background-color: rgba(37, 99, 235, 0.12) !important;
+}
+
+/* Theme toggle styling */
+.theme-toggle {
+  color: #64748b;
+  transition: transform 0.3s;
+}
+
+.theme-toggle:hover {
+  transform: rotate(20deg);
+  color: var(--accent);
+}
+
+/* ==========================================================================
+   Dark Mode Glassmorphic Overrides
+   ========================================================================== */
+.dark-theme .user-navbar {
+  background: rgba(15, 23, 42, 0.75);
+  border-bottom: 1px solid rgba(51, 65, 85, 0.4);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.15);
+}
+
+.dark-theme .brand {
+  background: linear-gradient(135deg, #f8fafc 0%, #3b82f6 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.dark-theme .nav-link-btn {
+  color: #94a3b8;
+}
+
+.dark-theme .nav-link-btn:hover {
+  background-color: rgba(59, 130, 246, 0.15);
+  color: #60a5fa;
+}
+
+.dark-theme .nav-link-btn.active {
+  background-color: rgba(59, 130, 246, 0.22);
+  color: #60a5fa;
+  border-color: rgba(59, 130, 246, 0.35);
+}
+
+.dark-theme .dropdown-menu {
+  background: rgba(15, 23, 42, 0.9);
+  border-color: rgba(51, 65, 85, 0.5);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+
+.dark-theme .dropdown-item {
+  color: #94a3b8;
+}
+
+.dark-theme .dropdown-item:hover {
+  background-color: rgba(59, 130, 246, 0.15);
+  color: #60a5fa;
+}
+
+.dark-theme .user-nav-badge {
+  background-color: rgba(59, 130, 246, 0.15) !important;
+  color: #60a5fa !important;
+  border-color: rgba(59, 130, 246, 0.25) !important;
+}
+
+.dark-theme .theme-toggle {
+  color: #94a3b8;
+}
+
+/* ==========================================================================
+   Footer Styling
+   ========================================================================== */
 .user-footer {
   background-color: #0f172a;
   color: #94a3b8;

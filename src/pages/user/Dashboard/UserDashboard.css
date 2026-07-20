@@ -3,46 +3,7 @@
   background-color: var(--background);
 }
 
-.user-navbar {
-  background-color: var(--navbar);
-  color: #FFFFFF;
-  padding: 16px 0;
-}
-
-.navbar-container {
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 0 20px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
-
-.brand {
-  font-family: 'Poppins', sans-serif;
-  color: #FFFFFF;
-}
-
-.nav-links {
-  display: flex;
-  gap: 24px;
-  align-items: center;
-}
-
-.nav-links a {
-  color: rgba(255, 255, 255, 0.7);
-  font-weight: 500;
-  transition: color 0.2s;
-  text-decoration: none;
-}
-
-.nav-links a:hover, .nav-links a.active {
-  color: #FFFFFF;
-}
-
-.logout-btn {
-  color: var(--error) !important;
-}
+/* Navbar styles moved to UserLayout.css */
 
 /* Nav Search */
 .nav-search-bar {

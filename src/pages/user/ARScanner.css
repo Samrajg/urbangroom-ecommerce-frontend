@@ -1,0 +1,163 @@
+.ar-scanner-page {
+  min-height: 90vh;
+  padding-bottom: 60px;
+}
+
+.ar-hero {
+  background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+  color: #ffffff;
+  padding: 40px 24px;
+  text-align: center;
+}
+
+.ar-hero h2 {
+  font-family: 'Poppins', sans-serif;
+  font-size: 2.25rem;
+  font-weight: 700;
+}
+
+.ar-hero p {
+  font-size: 1.05rem;
+  color: #94a3b8;
+  margin-top: 8px;
+}
+
+.ar-scanner-workspace {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 30px;
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+@media (max-width: 800px) {
+  .ar-scanner-workspace {
+    grid-template-columns: 1fr;
+  }
+}
+
+.camera-viewport-card {
+  background: #0f172a;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 2px solid #334155;
+  aspect-ratio: 16/10;
+  display: flex;
+}
+
+.viewport-stream-box {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  position: relative;
+}
+
+.live-video-element {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 1;
+}
+
+/* Face target sight */
+.face-target-sight {
+  position: absolute;
+  z-index: 5;
+  width: 200px;
+  height: 250px;
+  border: 2px dashed rgba(59, 130, 246, 0.6);
+  border-radius: 50%;
+  box-shadow: 0 0 0 9999px rgba(15, 23, 42, 0.65);
+}
+
+/* Laser scan line anim */
+.laser-scanning-line {
+  position: absolute;
+  z-index: 6;
+  width: 100%;
+  height: 3px;
+  background-color: var(--accent);
+  box-shadow: 0 0 8px var(--accent);
+  animation: scanlaser 2s infinite ease-in-out;
+}
+
+@keyframes scanlaser {
+  0% { top: 10%; }
+  50% { top: 90%; }
+  100% { top: 10%; }
+}
+
+.scan-progress-box {
+  position: absolute;
+  bottom: 24px;
+  z-index: 8;
+  width: 80%;
+  background: rgba(15, 23, 42, 0.85);
+  border-radius: 6px;
+  padding: 8px 16px;
+  text-align: center;
+}
+
+.progress-fill-bar {
+  height: 4px;
+  background-color: var(--accent);
+  margin-bottom: 6px;
+  border-radius: 20px;
+  transition: width 0.15s ease;
+}
+
+.scan-progress-box span {
+  font-size: 11.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.ar-diagnose-results {
+  height: fit-content;
+}
+
+.results-specs-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.results-spec-row {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 8px;
+}
+
+.results-spec-row span {
+  font-size: 13px;
+  color: var(--subtext);
+}
+
+.results-spec-row strong {
+  font-size: 13.5px;
+  color: var(--text);
+}
+
+.matched-prods-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.matched-prod-row {
+  background-color: #f8fafc;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}

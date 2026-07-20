@@ -32,6 +32,13 @@ import UserProfile from '../pages/user/Profile';
 import UserSettings from '../pages/user/Settings';
 import UserOrders from '../pages/user/Orders';
 import UserGiftStudio from '../pages/user/GiftStudio';
+import UserMixologyLab from '../pages/user/MixologyLab';
+import UserGroomingCabinet from '../pages/user/GroomingCabinet';
+import UserSubscriptions from '../pages/user/Subscriptions';
+import UserARScanner from '../pages/user/ARScanner';
+import UserProgressJournal from '../pages/user/ProgressJournal';
+import UserGlossary from '../pages/user/Glossary';
+import UserB2BWholesale from '../pages/user/B2BWholesale';
 
 function AppRoutes() {
   return (
@@ -74,6 +81,13 @@ function AppRoutes() {
           <Route path="/user/settings" element={<UserSettings />} />
           <Route path="/user/orders" element={<UserOrders />} />
           <Route path="/user/gift-studio" element={<UserGiftStudio />} />
+          <Route path="/user/mixology" element={<UserMixologyLab />} />
+          <Route path="/user/cabinet" element={<UserGroomingCabinet />} />
+          <Route path="/user/subscriptions" element={<UserSubscriptions />} />
+          <Route path="/user/ar-scanner" element={<UserARScanner />} />
+          <Route path="/user/journal" element={<UserProgressJournal />} />
+          <Route path="/user/glossary" element={<UserGlossary />} />
+          <Route path="/user/wholesale" element={<UserB2BWholesale />} />
         </Route>
       </Routes>
     </Router>

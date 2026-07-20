@@ -1,0 +1,149 @@
+.wholesale-page {
+  min-height: 90vh;
+  padding-bottom: 60px;
+}
+
+.wholesale-hero {
+  background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+  color: #ffffff;
+  padding: 40px 24px;
+  text-align: center;
+}
+
+.wholesale-hero h2 {
+  font-family: 'Poppins', sans-serif;
+  font-size: 2.25rem;
+  font-weight: 700;
+}
+
+.wholesale-hero p {
+  font-size: 1.05rem;
+  color: #94a3b8;
+  margin-top: 8px;
+}
+
+.wholesale-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 30px;
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+@media (max-width: 900px) {
+  .wholesale-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.form-group-wholesale {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-group-wholesale label {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.form-group-wholesale input, .form-group-wholesale select {
+  padding: 10px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  outline: none;
+  font-family: inherit;
+  font-size: 13.5px;
+  background-color: #f8fafc;
+}
+
+.form-group-wholesale input:focus, .form-group-wholesale select:focus {
+  border-color: var(--accent);
+  background-color: #ffffff;
+}
+
+.slider-limits {
+  display: flex;
+  justify-content: space-between;
+  font-size: 11px;
+  color: var(--subtext);
+  margin-top: 4px;
+}
+
+.bulk-pricing-tiers .tiers-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.tier-item {
+  background-color: #f8fafc;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 8px 12px;
+  font-size: 13px;
+  display: flex;
+  justify-content: space-between;
+  color: var(--subtext);
+}
+
+.tier-item.active {
+  background-color: #eff6ff;
+  border-color: #bfdbfe;
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.wholesale-success {
+  background-color: #eff6ff;
+  border: 1px solid #bfdbfe;
+  border-radius: 8px;
+  padding: 12px;
+  color: #1e3a8a;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.pricing-sticky-wholesale {
+  position: sticky;
+  top: 24px;
+}
+
+.pricing-summary-wholesale {
+  background-color: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 24px;
+}
+
+.wholesale-breakdown-details {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.breakdown-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13.5px;
+  color: var(--subtext);
+}
+
+.breakdown-row strong {
+  color: var(--text);
+}
+
+.grand-total-wholesale {
+  border-top: 1px solid var(--border);
+  padding-top: 16px;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.grand-total-wholesale strong {
+  color: var(--accent);
+  font-size: 20px;
+}

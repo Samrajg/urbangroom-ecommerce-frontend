@@ -43,6 +43,8 @@ function UserHeader() {
           <NavLink to="/user/dashboard" className={({ isActive }) => `nav-link-btn ${isActive ? 'active' : ''}`}>Home</NavLink>
           <NavLink to="/user/products" className={({ isActive }) => `nav-link-btn ${isActive ? 'active' : ''}`}>Products</NavLink>
           <NavLink to="/user/gift-studio" className={({ isActive }) => `nav-link-btn ${isActive ? 'active' : ''}`}>Gift Studio</NavLink>
+          <NavLink to="/user/mixology" className={({ isActive }) => `nav-link-btn ${isActive ? 'active' : ''}`}>Mixology Lab</NavLink>
+          <NavLink to="/user/ar-scanner" className={({ isActive }) => `nav-link-btn ${isActive ? 'active' : ''}`}>AR Scanner</NavLink>
           
           {/* Dropdown for Inquiries */}
           <div className="nav-dropdown" onMouseEnter={() => setInquiriesOpen(true)} onMouseLeave={() => setInquiriesOpen(false)}>
@@ -55,6 +57,8 @@ function UserHeader() {
                 <Link to="/user/contact" className="dropdown-item">Contact Us</Link>
                 <Link to="/user/apply" className="dropdown-item">Application Form</Link>
                 <Link to="/user/enquire" className="dropdown-item">Enquiry Form</Link>
+                <Link to="/user/glossary" className="dropdown-item">Ingredients Glossary</Link>
+                <Link to="/user/wholesale" className="dropdown-item">B2B Wholesale</Link>
               </div>
             )}
           </div>
@@ -81,6 +85,9 @@ function UserHeader() {
             {userDropdownOpen && (
               <div className="dropdown-menu">
                 <Link to="/user/profile" className="dropdown-item">My Profile</Link>
+                <Link to="/user/cabinet" className="dropdown-item">My Cabinet</Link>
+                <Link to="/user/subscriptions" className="dropdown-item">My Subscriptions</Link>
+                <Link to="/user/journal" className="dropdown-item">Skincare Journal</Link>
                 <Link to="/user/orders" className="dropdown-item">My Orders</Link>
                 <Link to="/user/settings" className="dropdown-item">Settings</Link>
                 <button 
@@ -118,6 +125,8 @@ function UserFooter() {
               <li><Link to="/user/products?category=Face">Skincare</Link></li>
               <li><Link to="/user/products?category=Hair">Haircare</Link></li>
               <li><Link to="/user/gift-studio">Gift Studio</Link></li>
+              <li><Link to="/user/mixology">Mixology Lab</Link></li>
+              <li><Link to="/user/ar-scanner">AR Scanner</Link></li>
             </ul>
           </div>
 

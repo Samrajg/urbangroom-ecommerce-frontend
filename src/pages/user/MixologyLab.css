@@ -1,0 +1,193 @@
+.mixology-page {
+  min-height: 90vh;
+  padding-bottom: 60px;
+}
+
+.mixology-hero {
+  background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+  color: #ffffff;
+  padding: 40px 24px;
+  text-align: center;
+}
+
+.mixology-hero h2 {
+  font-family: 'Poppins', sans-serif;
+  font-size: 2.25rem;
+  font-weight: 700;
+}
+
+.mixology-hero p {
+  font-size: 1.05rem;
+  color: #94a3b8;
+  margin-top: 8px;
+}
+
+.mixology-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 30px;
+}
+
+@media (max-width: 900px) {
+  .mixology-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.mixology-card {
+  background-color: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.form-group-mixology input {
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 14px;
+  outline: none;
+  background-color: #f8fafc;
+  width: 100%;
+}
+
+.form-group-mixology input:focus {
+  border-color: var(--accent);
+  background-color: #ffffff;
+}
+
+.slider-group {
+  margin-bottom: 18px;
+}
+
+.slider-group label {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.slider-group input[type="range"] {
+  width: 100%;
+  margin-top: 8px;
+  cursor: pointer;
+}
+
+.sticky-preview-mix {
+  position: sticky;
+  top: 24px;
+}
+
+.mix-bottle-card {
+  background-color: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.preview-lbl {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--subtext);
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* Dropper Bottle graphics */
+.dropper-bottle {
+  margin: 0 auto;
+  width: 110px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.dropper-cap {
+  width: 24px;
+  height: 20px;
+  background-color: #475569;
+  border-radius: 6px 6px 2px 2px;
+}
+
+.dropper-collar {
+  width: 32px;
+  height: 10px;
+  background-color: #1e293b;
+  border-radius: 2px;
+}
+
+.dropper-neck {
+  width: 18px;
+  height: 16px;
+  background: rgba(226, 232, 240, 0.6);
+  border-left: 1px solid rgba(148, 163, 184, 0.4);
+  border-right: 1px solid rgba(148, 163, 184, 0.4);
+}
+
+.dropper-body {
+  width: 90px;
+  height: 160px;
+  background: linear-gradient(135deg, rgba(255,255,255,0.8) 0%, rgba(241,245,249,0.3) 100%);
+  border: 2px solid rgba(148, 163, 184, 0.5);
+  border-radius: 16px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.dropper-fluid {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  transition: background-color 0.3s;
+}
+
+.dropper-label {
+  background-color: #0f172a;
+  color: #ffffff;
+  border-radius: 6px;
+  width: 74px;
+  height: 80px;
+  z-index: 5;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 6px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+.mix-label-name {
+  font-size: 9.5px;
+  font-weight: 700;
+  color: #f59e0b;
+  margin: 2px 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: 62px;
+}
+
+.mix-totals {
+  border-top: 1px solid var(--border);
+  padding-top: 20px;
+}
+
+.mix-success {
+  background-color: #eff6ff;
+  border: 1px solid #bfdbfe;
+  border-radius: 8px;
+  padding: 12px;
+  color: #1e3a8a;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
