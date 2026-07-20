@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useRef } from 'react';
+import { Link } from 'react-router-dom';
 import { FaCamera, FaSpinner, FaRegCheckCircle, FaRobot } from 'react-icons/fa';
 import './ARScanner.css';
 

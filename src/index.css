@@ -225,3 +225,60 @@ a {
   color: var(--error);
 }
 
+/* ==========================================================================
+   Global Dark Theme Overrides for Feature Components
+   ========================================================================== */
+.dark-theme .card-item-base, 
+.dark-theme .mixology-card, 
+.dark-theme .mix-bottle-card,
+.dark-theme .sub-planner-card,
+.dark-theme .journal-card,
+.dark-theme .glossary-card,
+.dark-theme .wholesale-card,
+.dark-theme .pricing-summary-wholesale,
+.dark-theme .streak-stats-banner,
+.dark-theme .ar-results-card,
+.dark-theme .vanity-cabinet-framework {
+  background-color: var(--surface);
+  border-color: var(--border);
+  color: var(--text);
+}
+
+.dark-theme input, 
+.dark-theme textarea, 
+.dark-theme select,
+.dark-theme .form-group-mixology input,
+.dark-theme .form-group-journal textarea,
+.dark-theme .form-group-wholesale input,
+.dark-theme .form-group-wholesale select {
+  background-color: rgba(255, 255, 255, 0.05) !important;
+  color: var(--text) !important;
+  border-color: var(--border) !important;
+}
+
+.dark-theme .matched-prod-row,
+.dark-theme .tier-item,
+.dark-theme .journal-entry-row {
+  background-color: rgba(255, 255, 255, 0.03);
+  border-color: var(--border);
+}
+
+.dark-theme .mix-success,
+.dark-theme .wholesale-success,
+.dark-theme .journal-success-alert {
+  background-color: rgba(59, 130, 246, 0.15);
+  border-color: rgba(59, 130, 246, 0.3);
+  color: #60a5fa;
+}
+
+.dark-theme .results-spec-row strong,
+.dark-theme .breakdown-row strong,
+.dark-theme .bottle-label-name,
+.dark-theme .sub-product-title,
+.dark-theme .entry-date {
+  color: var(--text) !important;
+}
+
+.dark-theme h1, .dark-theme h2, .dark-theme h3, .dark-theme h4, .dark-theme h5, .dark-theme h6, .dark-theme strong, .dark-theme label {
+  color: var(--text);
+}
