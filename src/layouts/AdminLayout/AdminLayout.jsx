@@ -22,7 +22,13 @@ function AdminLayout() {
             Orders
           </NavLink>
           <NavLink to="/admin/customers" className={({ isActive }) => (isActive ? 'active' : '')}>
-            Customers
+            Users
+          </NavLink>
+          <NavLink to="/admin/coupons" className={({ isActive }) => (isActive ? 'active' : '')}>
+            Coupons
+          </NavLink>
+          <NavLink to="/admin/faq" className={({ isActive }) => (isActive ? 'active' : '')}>
+            Manage FAQ
           </NavLink>
           <NavLink to="/admin/login" className="logout">
             Logout

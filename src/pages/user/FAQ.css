@@ -1,0 +1,125 @@
+.faq-page {
+  min-height: 80vh;
+  padding-bottom: 60px;
+}
+
+.faq-hero {
+  background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+  color: #ffffff;
+  padding: 40px 24px;
+  text-align: center;
+}
+
+.faq-hero h2 {
+  font-family: 'Poppins', sans-serif;
+  font-size: 2.25rem;
+  font-weight: 700;
+}
+
+.faq-hero p {
+  font-size: 1.05rem;
+  color: #94a3b8;
+  margin-top: 8px;
+}
+
+.faq-workspace-grid {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  gap: 30px;
+}
+
+@media (max-width: 768px) {
+  .faq-workspace-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.faq-categories-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.faq-cat-btn {
+  background-color: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 12px 16px;
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text);
+  cursor: pointer;
+  text-align: left;
+  transition: all 0.2s;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
+}
+
+.faq-cat-btn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.faq-cat-btn.active {
+  background-color: var(--accent);
+  border-color: var(--accent);
+  color: #ffffff;
+  box-shadow: 0 4px 10px rgba(59, 130, 246, 0.2);
+}
+
+.faq-accordion-panel {
+  background-color: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.accordion-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.accordion-card {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  overflow: hidden;
+  background-color: #f8fafc;
+  transition: all 0.2s;
+}
+
+.accordion-card.expanded {
+  border-color: var(--accent);
+  background-color: #ffffff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.03);
+}
+
+.accordion-header {
+  padding: 16px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  font-size: 14.5px;
+  font-weight: 600;
+  color: var(--text);
+  user-select: none;
+}
+
+.accordion-header:hover {
+  color: var(--accent);
+}
+
+.accordion-body {
+  padding: 0 20px 16px;
+  border-top: 1px solid #f1f5f9;
+  padding-top: 12px;
+}
+
+.accordion-body p {
+  font-size: 13.5px;
+  color: var(--subtext);
+  line-height: 1.5;
+  margin: 0;
+}

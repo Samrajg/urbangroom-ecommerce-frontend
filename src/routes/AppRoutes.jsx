@@ -14,8 +14,24 @@ import AdminProducts from '../pages/admin/Products/AdminProducts';
 import AdminCategories from '../pages/admin/Categories/AdminCategories';
 import AdminOrders from '../pages/admin/Orders/AdminOrders';
 import AdminCustomers from '../pages/admin/Customers/AdminCustomers';
+import AdminCoupons from '../pages/admin/Coupons';
+import AdminFAQManager from '../pages/admin/FAQManager';
 import AdminLayout from '../layouts/AdminLayout/AdminLayout';
+import UserLayout from '../layouts/UserLayout';
 import UserDashboard from '../pages/user/Dashboard/UserDashboard';
+import UserProducts from '../pages/user/Products';
+import UserProductDetails from '../pages/user/ProductDetails';
+import UserCart from '../pages/user/Cart';
+import UserContactUs from '../pages/user/ContactUs';
+import UserFAQ from '../pages/user/FAQ';
+import UserApplicationForm from '../pages/user/ApplicationForm';
+import UserEnquiryForm from '../pages/user/EnquiryForm';
+import UserPrivacyPolicy from '../pages/user/PrivacyPolicy';
+import UserTermsConditions from '../pages/user/TermsConditions';
+import UserProfile from '../pages/user/Profile';
+import UserSettings from '../pages/user/Settings';
+import UserOrders from '../pages/user/Orders';
+import UserGiftStudio from '../pages/user/GiftStudio';
 
 function AppRoutes() {
   return (
@@ -38,10 +54,27 @@ function AppRoutes() {
           <Route path="/admin/categories" element={<AdminCategories />} />
           <Route path="/admin/orders" element={<AdminOrders />} />
           <Route path="/admin/customers" element={<AdminCustomers />} />
+          <Route path="/admin/coupons" element={<AdminCoupons />} />
+          <Route path="/admin/faq" element={<AdminFAQManager />} />
         </Route>
 
-        {/* User Dashboard Routes */}
-        <Route path="/user/dashboard" element={<UserDashboard />} />
+        {/* User Workspace Routes (Nested in UserLayout) */}
+        <Route element={<UserLayout />}>
+          <Route path="/user/dashboard" element={<UserDashboard />} />
+          <Route path="/user/products" element={<UserProducts />} />
+          <Route path="/user/product/:id" element={<UserProductDetails />} />
+          <Route path="/user/cart" element={<UserCart />} />
+          <Route path="/user/contact" element={<UserContactUs />} />
+          <Route path="/user/faq" element={<UserFAQ />} />
+          <Route path="/user/apply" element={<UserApplicationForm />} />
+          <Route path="/user/enquire" element={<UserEnquiryForm />} />
+          <Route path="/user/privacy" element={<UserPrivacyPolicy />} />
+          <Route path="/user/terms" element={<UserTermsConditions />} />
+          <Route path="/user/profile" element={<UserProfile />} />
+          <Route path="/user/settings" element={<UserSettings />} />
+          <Route path="/user/orders" element={<UserOrders />} />
+          <Route path="/user/gift-studio" element={<UserGiftStudio />} />
+        </Route>
       </Routes>
     </Router>
   );

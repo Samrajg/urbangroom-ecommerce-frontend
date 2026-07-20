@@ -1,0 +1,169 @@
+.orders-page-wrapper {
+  min-height: 80vh;
+  padding-bottom: 60px;
+}
+
+.orders-hero-header {
+  background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+  color: #ffffff;
+  padding: 40px 24px;
+  text-align: center;
+}
+
+.orders-hero-header h2 {
+  font-family: 'Poppins', sans-serif;
+  font-size: 2.25rem;
+  font-weight: 700;
+}
+
+.orders-hero-header p {
+  font-size: 1.05rem;
+  color: #94a3b8;
+  margin-top: 8px;
+}
+
+.orders-timeline-list {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.order-tracker-card {
+  background-color: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.order-tracker-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 14px;
+}
+
+.order-id-lbl {
+  display: block;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.order-date-val {
+  font-size: 13px;
+  color: var(--subtext);
+}
+
+.order-total-lbl {
+  display: block;
+  font-size: 12px;
+  color: var(--subtext);
+  text-transform: uppercase;
+}
+
+.order-total-val {
+  font-size: 18px;
+  color: var(--text);
+}
+
+.order-items-summary {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.order-item-mini-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+  color: var(--text);
+}
+
+.badge-outline-sm {
+  border: 1px solid var(--border);
+  padding: 2px 8px;
+  border-radius: 20px;
+  font-size: 11.5px;
+  color: var(--subtext);
+}
+
+.order-subscription-params {
+  background-color: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  border-radius: 8px;
+  padding: 12px;
+  display: flex;
+  align-items: center;
+  font-size: 13.5px;
+  color: #166534;
+}
+
+.order-stepper-timeline {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.stepper-step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  text-align: center;
+  flex: 1;
+}
+
+.step-circle {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background-color: #cbd5e1;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 700;
+  z-index: 2;
+}
+
+.step-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--subtext);
+  margin-top: 6px;
+}
+
+.step-line {
+  height: 2px;
+  background-color: #e2e8f0;
+  flex-grow: 1;
+  z-index: 1;
+}
+
+/* Stepper state modifiers */
+.step-completed .step-circle {
+  background-color: var(--success);
+}
+.step-completed .step-label {
+  color: var(--success);
+}
+
+.step-active .step-circle {
+  background-color: var(--accent);
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.2);
+}
+.step-active .step-label {
+  color: var(--accent);
+}
+
+.order-actions-row {
+  border-top: 1px solid var(--border);
+  padding-top: 16px;
+  display: flex;
+}

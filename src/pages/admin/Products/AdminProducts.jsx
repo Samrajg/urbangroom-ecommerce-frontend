@@ -139,6 +139,7 @@ function AdminProducts() {
               <th onClick={() => handleSort('category')} style={{ cursor: 'pointer', userSelect: 'none' }}>Category {getSortIcon('category')}</th>
               <th onClick={() => handleSort('price')} style={{ cursor: 'pointer', userSelect: 'none' }}>Price {getSortIcon('price')}</th>
               <th onClick={() => handleSort('stock')} style={{ cursor: 'pointer', userSelect: 'none' }}>Stock {getSortIcon('stock')}</th>
+              <th>Est. Days Left</th>
               <th>Status</th>
               <th>Actions</th>
             </tr>
@@ -169,6 +170,21 @@ function AdminProducts() {
                   </span>
                 </td>
                 <td>
+                  {(() => {
+                    const velocity = product.id === 1 ? 4.5 : product.id === 2 ? 8.2 : product.id === 3 ? 5.0 : product.id === 4 ? 2.1 : product.id === 5 ? 0 : 1.5;
+                    if (product.stock === 0) return <span style={{ color: 'var(--error)', fontWeight: 'bold' }}>Out of Stock</span>;
+                    const daysLeft = Math.ceil(product.stock / velocity);
+                    return (
+                      <span 
+                        className={`badge ${daysLeft > 15 ? 'badge-success' : daysLeft > 7 ? 'badge-warning' : 'badge-error'}`}
+                        style={daysLeft <= 7 ? { backgroundColor: 'rgba(239, 68, 68, 0.1)', color: 'var(--error)', fontWeight: 'bold' } : {}}
+                      >
+                        {daysLeft} days left
+                      </span>
+                    );
+                  })()}
+                </td>
+                <td>
                   <span className={`badge ${product.status === 'Active' ? 'badge-success' : 'badge-warning'}`}>
                     {product.status}
                   </span>
@@ -185,7 +201,7 @@ function AdminProducts() {
             ))}
             {currentProducts.length === 0 && (
               <tr>
-                <td colSpan="9" style={{ textAlign: 'center', padding: '20px', color: '#777' }}>No products found.</td>
+                <td colSpan="10" style={{ textAlign: 'center', padding: '20px', color: '#777' }}>No products found.</td>
               </tr>
             )}
           </tbody>

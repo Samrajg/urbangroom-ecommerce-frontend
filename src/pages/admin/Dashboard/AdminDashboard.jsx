@@ -51,6 +51,37 @@ const reviews = [
 
 function AdminDashboard() {
   const [dateRange, setDateRange] = useState('Today');
+  const [liveFeed, setLiveFeed] = useState([
+    { id: 1, text: 'John Doe registered as a new user.', time: 'Just now', type: 'user' },
+    { id: 2, text: 'Order #ORD-092 completed by Alice Cooper.', time: '1 min ago', type: 'order' },
+    { id: 3, text: 'Bob Marley added Charcoal Face Wash to cart.', time: '3 mins ago', type: 'cart' },
+  ]);
+
+  React.useEffect(() => {
+    const feedInterval = setInterval(() => {
+      const names = ['Michael S.', 'Sarah K.', 'David L.', 'Emma W.', 'Vikram R.', 'Jessica M.'];
+      const actions = [
+        { text: 'added Premium Beard Oil to cart.', type: 'cart' },
+        { text: 'placed a new order.', type: 'order' },
+        { text: 'created a new account.', type: 'user' },
+        { text: 'added Hydrating Face Cream to wishlist.', type: 'wishlist' },
+        { text: 'applied coupon BEARD20.', type: 'coupon' },
+      ];
+      
+      const randomName = names[Math.floor(Math.random() * names.length)];
+      const randomAction = actions[Math.floor(Math.random() * actions.length)];
+      const newEvent = {
+        id: Date.now(),
+        text: `${randomName} ${randomAction.text}`,
+        time: 'Just now',
+        type: randomAction.type
+      };
+
+      setLiveFeed(prev => [newEvent, ...prev.slice(0, 4)]);
+    }, 6000);
+
+    return () => clearInterval(feedInterval);
+  }, []);
 
   const getStatusBadge = (status) => {
     switch (status) {
@@ -105,8 +136,8 @@ function AdminDashboard() {
           <span className="growth positive">↑ +12% this week</span>
         </div>
         <div className="card stat-card">
-          <h3 className="text-subtext">Customers</h3>
-          <p className="stat-value">3,210</p>
+          <h3 className="text-subtext">Total Users</h3>
+          <p className="stat-value">3,216</p>
           <span className="growth positive">↑ +8% this week</span>
         </div>
       </div>
@@ -246,6 +277,31 @@ function AdminDashboard() {
                   <span className="stars">{'★'.repeat(rev.rating)}{'☆'.repeat(5-rev.rating)}</span>
                 </div>
                 <p className="small-text text-subtext">"{rev.text}"</p>
+              </li>
+            ))}
+          </ul>
+        </div>
+
+        {/* Live Sales Activity Feed */}
+        <div className="card list-card live-feed-card">
+          <div className="feed-header mb-4" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+            <h3 className="card-title" style={{ margin: 0 }}>Live Activity Feed</h3>
+            <span className="live-dot-pulse"></span>
+          </div>
+          <ul className="item-list">
+            {liveFeed.map((item) => (
+              <li key={item.id} className="list-row feed-row" style={{ display: 'flex', alignItems: 'center', gap: '12px', paddingBottom: '12px', borderBottom: '1px solid var(--border)' }}>
+                <div className={`feed-icon-badge ${item.type}`} style={{
+                  width: '32px', height: '32px', borderRadius: '50%', display: 'flex', alignItems: 'center', justifyContent: 'center',
+                  background: item.type === 'user' ? '#eff6ff' : item.type === 'order' ? '#ecfdf5' : item.type === 'cart' ? '#fff7ed' : '#f5f5f5',
+                  fontSize: '14px'
+                }}>
+                  {item.type === 'user' ? '👤' : item.type === 'order' ? '💰' : item.type === 'cart' ? '🛒' : '⚡'}
+                </div>
+                <div className="list-info" style={{ flexGrow: 1 }}>
+                  <p className="small-text" style={{ fontWeight: 600, color: '#1e293b', margin: 0 }}>{item.text}</p>
+                  <p className="small-text text-subtext" style={{ fontSize: '0.75rem', margin: 0 }}>{item.time}</p>
+                </div>
               </li>
             ))}
           </ul>

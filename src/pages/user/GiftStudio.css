@@ -1,0 +1,349 @@
+.gift-studio-page {
+  min-height: 90vh;
+  padding-bottom: 60px;
+}
+
+.gift-studio-hero {
+  background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+  color: #ffffff;
+  padding: 40px 24px;
+  text-align: center;
+}
+
+.gift-studio-hero h2 {
+  font-family: 'Poppins', sans-serif;
+  font-size: 2.25rem;
+  font-weight: 700;
+}
+
+.gift-studio-hero p {
+  font-size: 1.05rem;
+  color: #94a3b8;
+  margin-top: 8px;
+}
+
+.gift-studio-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 30px;
+}
+
+@media (max-width: 900px) {
+  .gift-studio-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.builder-section-card {
+  background-color: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.step-badge {
+  background-color: #eff6ff;
+  color: var(--accent);
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  padding: 3px 8px;
+  border-radius: 4px;
+}
+
+.section-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.packaging-options-flex {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.pkg-select-card {
+  background-color: #f8fafc;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 16px;
+  text-align: left;
+  cursor: pointer;
+  outline: none;
+  font-family: inherit;
+  transition: all 0.2s;
+  display: flex;
+  flex-direction: column;
+}
+
+.pkg-select-card:hover {
+  border-color: var(--accent);
+  background-color: #ffffff;
+}
+
+.pkg-select-card.active {
+  border-color: var(--accent);
+  background-color: #ffffff;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+}
+
+.pkg-select-card strong {
+  font-size: 14.5px;
+  color: var(--text);
+}
+
+.pkg-select-card .price-tag {
+  font-size: 13px;
+  color: var(--accent);
+  font-weight: 700;
+  margin-top: 2px;
+}
+
+.pkg-select-card .desc {
+  font-size: 12px;
+  color: var(--subtext);
+  margin-top: 6px;
+}
+
+.ribbons-flex {
+  display: flex;
+  gap: 12px;
+}
+
+.ribbon-color-btn {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 1px solid var(--border);
+  cursor: pointer;
+  outline: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ribbon-gold { background-color: #f59e0b; }
+.ribbon-black { background-color: #111827; }
+.ribbon-crimson { background-color: #b91c1c; }
+.ribbon-forestgreen { background-color: #15803d; }
+
+.ribbon-color-btn.active {
+  transform: scale(1.15);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.25);
+}
+
+.form-group-gift {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-group-gift input, .form-group-gift textarea {
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 13.5px;
+  outline: none;
+  background-color: #f8fafc;
+}
+
+.form-group-gift input:focus, .form-group-gift textarea:focus {
+  border-color: var(--accent);
+  background-color: #ffffff;
+}
+
+.gift-products-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+@media (max-width: 500px) {
+  .gift-products-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.gift-product-selector-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  background-color: #f8fafc;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 12px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.gift-product-selector-card input[type="checkbox"] {
+  margin-top: 4px;
+}
+
+.gift-product-selector-card strong {
+  font-size: 13px;
+  color: var(--text);
+}
+
+.gift-product-selector-card.selected {
+  border-color: var(--accent);
+  background-color: #ffffff;
+}
+
+.sticky-preview-wrapper {
+  position: sticky;
+  top: 24px;
+}
+
+.preview-card-gift {
+  background-color: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.preview-lbl {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--subtext);
+  margin-bottom: 12px;
+}
+
+/* Glass Bottle Mockup */
+.bottle-mockup-frame {
+  margin: 0 auto;
+  width: 120px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.bottle-nozzle {
+  width: 16px;
+  height: 14px;
+  background-color: #cbd5e1;
+  border-radius: 2px;
+  border: 1px solid #94a3b8;
+}
+
+.bottle-neck {
+  width: 24px;
+  height: 20px;
+  background: linear-gradient(90deg, rgba(203,213,225,0.6) 0%, rgba(241,245,249,0.3) 100%);
+  border-left: 1px solid rgba(148,163,184,0.3);
+  border-right: 1px solid rgba(148,163,184,0.3);
+}
+
+.bottle-body {
+  width: 100px;
+  height: 150px;
+  background: linear-gradient(135deg, rgba(255,255,255,0.7) 0%, rgba(226,232,240,0.4) 100%);
+  border: 2px solid rgba(148,163,184,0.4);
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+}
+
+.bottle-label {
+  background-color: #1e293b;
+  color: #ffffff;
+  border-radius: 6px;
+  width: 100%;
+  height: 90px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 8px;
+  text-align: center;
+}
+
+.bottle-label h5 {
+  font-size: 9px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #94a3b8;
+  margin-bottom: 6px;
+}
+
+.engraving-text-serif {
+  font-family: 'Georgia', serif;
+  font-size: 11px;
+  font-style: italic;
+  color: #f59e0b;
+  margin: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: 76px;
+}
+
+.bottle-label-bottom {
+  font-size: 8px;
+  color: #64748b;
+  margin-top: 6px;
+  text-transform: uppercase;
+}
+
+/* Handwriting Card Mockup */
+.card-mockup-paper {
+  background-color: #fafaf9;
+  border: 1px dashed #d6d3d1;
+  border-radius: 6px;
+  padding: 20px;
+  min-height: 120px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.02);
+}
+
+.recipient-script {
+  font-family: 'Georgia', serif;
+  font-style: italic;
+  font-size: 14px;
+  color: #44403c;
+  margin-bottom: 8px;
+}
+
+.message-script {
+  font-family: 'Georgia', serif;
+  font-style: italic;
+  font-size: 13.5px;
+  color: #57534e;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.brand-watermark {
+  display: block;
+  text-align: right;
+  font-size: 10px;
+  text-transform: uppercase;
+  color: #a8a29e;
+  margin-top: 14px;
+}
+
+.pricing-box-gift {
+  background-color: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.gift-success-banner {
+  background-color: #eff6ff;
+  border: 1px solid #bfdbfe;
+  border-radius: 8px;
+  padding: 12px;
+  color: #1e3a8a;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
